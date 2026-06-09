@@ -183,7 +183,7 @@ Ejemplo de la estructura (no copies el contenido, escribe el tuyo):
 # INSIGHT DE NEGOCIO
 # ============================================================
 st.subheader("💡 Insight de negocio")
-st.info("El hallazgo mas significativo que encontre fue en la categoria de Furniture, en la region West presenta perdidas de $34,742, con un margen de -10.6%, con un margen de 12% (benchmark) se veria una ganancia potencial de $14,472.84, lo que nos dice que hay un vcalor destruido o no capturado de $27,251.84. Recomiendo revisar de donde provienen estas perdidas, auditar descuentos y costos aplicados en los proximos 6 meses y si el margen no mejora al menos 5% cerrar operaciones en esta region." )
+st.info("El hallazgo mas significativo que encontre fue en la categoria de Furniture, en la region West presenta perdidas de $34,742, con un margen de -10.6%, con un margen de 12% (benchmark) se veria una ganancia potencial de $14,472.84, lo que nos dice que hay un valor destruido o no capturado de $27,251.84. Recomiendo revisar de donde provienen estas perdidas, solucionar estos inconvenientes en los proximos 6 meses y si el margen no mejora al menos 5% cerrar operaciones en esta region." )
 
 # ============================================================
 # FOOTER
